@@ -1,0 +1,18 @@
+# Dependencies
+node_modules/
+
+# OS cruft
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+*.swp
+
+# Vercel
+.vercel/
+
+# Never commit secrets — if you ever move the Firebase config to a .env file
+.env
+.env.local
+.env.*.local
